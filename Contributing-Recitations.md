@@ -6,7 +6,7 @@ We want to export surah Al-Fatihah to separate mp3 files, so we start by downloa
 
 ![verse segment](https://manual.audacityteam.org/m/images/c/c9/labeltrack1.png)
 
-2. Add a label for the selected segment through `Edit -> Labels -> Add Label at Selection` or through <kbd>Ctrl</kbd> + <kbd>B</kbd> and name the label using the naming convention mentioned (e.g. 002005)
+2. Add a label for the selected segment through `Edit -> Labels -> Add Label at Selection` or through <kbd>Ctrl</kbd> + <kbd>B</kbd> and name the label using the naming convention mentioned (e.g. 001005)
 
 ![labeled segment](https://manual.audacityteam.org/m/images/4/43/labeltrack2.png)
 
