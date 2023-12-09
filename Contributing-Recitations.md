@@ -22,4 +22,6 @@ We want to export surah Al-Fatihah to separate mp3 files, so we start by downloa
   - Split files based on: `Labels` (don't include audio before first label)
   - Name files: `Using Label/Track Name`
 
-After you have successfully exported the 114 surahs to mp3 files, you can create a [GitLab](https://gitlab.com/) account and fork [qc-audio](https://gitlab.com/0xzer0x/qc-audio) repository (you might need to install `git-lfs`), clone your fork locally, add all the recitation files into a single directory named using the following convention *name_bitrate*. The final step is to open a [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html) to merge your fork with the main repository.
+After you have successfully exported the 114 surahs to mp3 files, you can create a [GitLab](https://gitlab.com/) account and fork [qc-audio](https://gitlab.com/0xzer0x/qc-audio) repository (you might need to install `git-lfs`), clone your fork locally, add all the recitation files into a single directory named using the following convention *name_bitrate*.
+
+The final step is to open a [merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html) to merge your fork with the main repository.
