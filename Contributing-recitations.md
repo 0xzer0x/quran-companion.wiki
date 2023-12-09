@@ -1,5 +1,3 @@
-# Contributing recitations
-
 You can add your favorite reciter by converting his full surah recitations to verse mp3 files in the format *sssvvv.mp3* where **s** is the 0-padded surah number & **v** is the 0-padded verse number in the surah (002005.mp3 = surah 2 verse 5) , I would suggest using [Audacity](https://www.audacityteam.org/download/) for the whole process as it offers  *labels* feature for exporting segments of an audio file. Let us take an example so that the process becomes clear.
 
 We want to export surah Al-Fatihah to separate mp3 files, so we start by downloading the surah recitation & opening it in Audacity.
