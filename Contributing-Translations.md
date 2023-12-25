@@ -10,4 +10,6 @@ Translation is done through the localization platform [crowdin](https://crowdin.
 
 3. You might need to have a look at [this documentation page](https://support.crowdin.com/online-editor/) to get familiar with the crowdin online editor
 
-4. Once a language translation is completed and approved, it will be added in the release following its approval
+4. Make sure to check `New Strings` under `account settings->notifications` to get notified when new strings that require translation are added
+
+5. Once a language translation is completed and approved, it will be added in the release following its approval
