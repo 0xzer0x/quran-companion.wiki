@@ -6,8 +6,8 @@ Translation is done through the localization platform [crowdin](https://crowdin.
 
 1. Create an account on [crowdin](https://crowdin.com)
 
-2. Go to the [Quran Companion](https://crowdin.com/project/quran-companion) translation page and select the language you want to translate to
+2. Use [this link](https://crowdin.com/project/quran-companion/invite?h=86a2925c5cda4f57e389f2c2651db9011947466) to access the project as a translator (can translate the content and vote for existing translations)
 
-3. You might need to have a look at [this documentation page](https://support.crowdin.com/for-volunteer-translators/) to get familiar with the crowdin online editor
+3. You might need to have a look at [this documentation page](https://support.crowdin.com/online-editor/) to get familiar with the crowdin online editor
 
-4. Approved translations will be added in the release following the approval
+4. Once a language translation is completed and approved, it will be added in the release following its approval
